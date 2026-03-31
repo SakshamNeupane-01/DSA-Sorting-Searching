@@ -1,7 +1,6 @@
-```java
+
 import java.util.*;
 
-/* -------------------- COMMON MODELS -------------------- */
 
 class Transaction {
     String id;
@@ -49,9 +48,7 @@ class Trade {
     }
 }
 
-/* =========================================================
-   PROBLEM 1: TRANSACTION SORTING
-   ========================================================= */
+   // PROBLEM 1: TRANSACTION SORTING
 
 class TransactionSorting {
 
@@ -102,9 +99,8 @@ class TransactionSorting {
     }
 }
 
-/* =========================================================
-   PROBLEM 2: CLIENT RISK SORTING
-   ========================================================= */
+   // PROBLEM 2: CLIENT RISK SORTING
+    
 
 class ClientSorting {
 
@@ -149,9 +145,7 @@ class ClientSorting {
     }
 }
 
-/* =========================================================
-   PROBLEM 3: TRADE VOLUME SORTING
-   ========================================================= */
+   // PROBLEM 3: TRADE VOLUME SORTING
 
 class TradeSorting {
 
@@ -219,9 +213,8 @@ class TradeSorting {
     }
 }
 
-/* =========================================================
-   PROBLEM 5 & 6: SEARCHING
-   ========================================================= */
+   // PROBLEM 5 & 6: SEARCHING
+    
 
 class Searching {
 
@@ -264,9 +257,7 @@ class Searching {
     }
 }
 
-/* =========================================================
-   MAIN DRIVER
-   ========================================================= */
+   // MAIN DRIVER
 
 public class Main {
     public static void main(String[] args) {
